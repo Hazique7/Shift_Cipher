@@ -1,0 +1,22 @@
+.homepage h1{
+    color: white;
+    font-size:48px
+}
+.homepage h6{
+    color: white;
+    font-size:15px
+}
+.Buttons{
+    display: inline-block;
+        margin: 20px 0px;
+        justify-content: space-between;
+}
+.Buttons button {
+    background-color: #6995b183;
+    width: 146px;
+    height: 51px;
+    border-radius: 10px;
+    font-size: 20px;
+    border: none;
+    margin-right: 10px; /* Adds space to the right of each button */
+}
